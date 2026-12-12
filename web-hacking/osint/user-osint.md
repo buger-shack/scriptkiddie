@@ -17,7 +17,7 @@
 - [Hunter](https://hunter.io/) и [Skymem](http://www.skymem.info/) — Search for corporate email addresses by URL.
 - [whatsmyname](https://whatsmyname.app/) — Searches for accounts in various services by login, based on public JSON.
 - [User Searcher](https://www.user-searcher.com/) — A free tool for finding a user by login on over 2 thousand websites.
-- [CheckUserNames](https://checkusernames.com/), [Instant Username Search](https://instantusername.com/#/), [Namecheckr](https://www.namecheckr.com/), [peekyou](https://www.peekyou.com/username), [usersearch](https://usersearch.org/) —Online services for searching user accounts by login.
+- [CheckUserNames](https://checkusernames.com/), [Instant Username Search](https://instantusername.com/#/), [Namecheckr](https://www.namecheckr.com/), [peekyou](https://www.peekyou.com/username), [usersearch](https://usersearch.com/) —Online services for searching user accounts by login.
 
 #### Social Medias
 
